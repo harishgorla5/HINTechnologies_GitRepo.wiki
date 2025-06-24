@@ -31,7 +31,7 @@ git remote -v
 
 If not added, use:
 ```bash
-git remote add origin https://github.com/harishgorla5/HINTechnologies_GitRepo.git
+git remote add origin https://github.com/**********GitRepo.git
 ```
 
 ---
